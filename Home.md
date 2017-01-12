@@ -1,0 +1,5 @@
+![def_1](https://github.com/Bo-Yuan-Huang/ILA/blob/master/docs/formal_definition/ILA-1.png)
+![def_2](https://github.com/Bo-Yuan-Huang/ILA/blob/master/docs/formal_definition/ILA-2.png)
+![def_3](https://github.com/Bo-Yuan-Huang/ILA/blob/master/docs/formal_definition/ILA-3.png)
+![def_4](https://github.com/Bo-Yuan-Huang/ILA/blob/master/docs/formal_definition/ILA-4.png)
+![def_5](https://github.com/Bo-Yuan-Huang/ILA/blob/master/docs/formal_definition/ILA-5.png)
