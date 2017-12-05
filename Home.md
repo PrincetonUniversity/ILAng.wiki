@@ -7,4 +7,4 @@ Using ILA to model different scenarios:
 * [Interrupt](https://github.com/Bo-Yuan-Huang/ILA-Tools/wiki/Modeling-Interrupt)
 * [Concurrency](https://github.com/Bo-Yuan-Huang/ILA-Tools/wiki/Modeling-Concurrency)
 
-ILA infrastructure [API manual](https://github.com/Bo-Yuan-Huang/ILA-Tools/wiki/ref-html/index.html)
+ILA infrastructure [API manual](https://bo-yuan-huang.github.io/files/ila-ref-manual/index.html)
