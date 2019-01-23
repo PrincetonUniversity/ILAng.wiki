@@ -1,1 +1,1 @@
-Welcome to the ILA wiki!
+Welcome to the ILAng wiki.
